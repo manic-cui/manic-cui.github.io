@@ -107,6 +107,13 @@ html[lang="zh-CN"] .nav { font-size: .9rem; letter-spacing: .08em; }
 main { max-width: var(--measure); margin: 0 auto; padding: 0 1.25rem 4rem; }
 
 .hero { padding-top: 4.2rem; }
+.hero > div { display: flow-root; }
+/* portrait: a small framed print at the top right of the introduction; the text runs around it */
+.portrait {
+  float: right; width: 10rem; height: auto; aspect-ratio: 4 / 5; object-fit: cover;
+  margin: .3rem 6px 1.1rem 2rem;
+  background: #FFFFFF; border: 1px solid var(--rule); box-shadow: 6px 6px 0 var(--accent-soft);
+}
 .name {
   font-family: var(--display); font-weight: 400;
   font-size: clamp(2.9rem, 6.4vw, 3.8rem); line-height: 1; letter-spacing: -.015em;
@@ -232,6 +239,10 @@ footer {
   .topbar-inner { padding-bottom: 0; }
   .nav { display: none; }
   .hero { padding-top: 1.5rem; }
+  /* next to the portrait the name stays on one line; the Chinese page puts the romanised name on its own line */
+  .name { font-size: clamp(2.1rem, 10.4vw, 2.5rem); }
+  .name .alt { display: block; margin: .45rem 0 0; }
+  .portrait { width: 6.2rem; margin: .1rem 5px .8rem 1rem; box-shadow: 5px 5px 0 var(--accent-soft); }
   .emails .addr { flex-direction: column; gap: .05rem; }
   .emails .sep { display: none; }
   .thumb { padding: .35rem .4rem; }
