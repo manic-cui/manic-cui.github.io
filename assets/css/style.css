@@ -210,7 +210,6 @@ html[lang="zh-CN"] .news { --dot-top: calc(.4rem + (1.85rem - var(--dot)) / 2); 
 .publist li { display: grid; grid-template-columns: 7rem 1fr; gap: 1rem; padding: .9rem 0; border-top: 1px solid var(--rule); }
 .publist li:first-child { border-top: 0; padding-top: .1rem; }
 .publist .tag { font-family: var(--serif); font-style: italic; font-size: 1.02rem; color: var(--accent); white-space: nowrap; }
-.publist .tag[data-venue="eccv"] { color: var(--green); }
 .publist .tag.pre { color: var(--muted); }
 .pl-title { font-family: var(--serif); font-weight: 500; font-size: 1.14rem; line-height: 1.32; margin: 0 0 .28rem; }
 .pl-title a { color: var(--ink); text-decoration-color: var(--rule); text-underline-offset: .22em; }
