@@ -20,5 +20,7 @@ Fonts are self-hosted so the pages load the same everywhere, including mainland 
 ## Editing
 
 - The English and Chinese pages are separate files; when you change one, change the other too.
+- Publications: the Selected / All switch counts the entries by itself; add a paper to the `pubs` and/or `publist` list.
+- After changing `style.css`, bump the `?v=` in both pages so browsers load the new file.
 - To update the CV, replace `assets/cv/Manni_Cui_CV.pdf`.
 - To preview locally, open `index.html` in a browser, or run `python3 -m http.server 8000` and visit http://localhost:8000.

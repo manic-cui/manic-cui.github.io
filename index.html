@@ -15,7 +15,7 @@
   <link rel="alternate" hreflang="zh-CN" href="https://manic-cui.github.io/zh/">
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="assets/fonts/Newsreader72pt-Regular.woff" as="font" type="font/woff" crossorigin>
-  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/style.css?v=20261217">
 </head>
 <body>
   <a class="skip" href="#content">Skip to content</a>
@@ -65,6 +65,7 @@
     <section id="news" aria-labelledby="h-news">
       <h2 id="h-news">News</h2>
       <ul class="news">
+        <li><time datetime="2026-12">Dec 2026</time><span>Two papers accepted to <strong>ICLR 2027</strong>: <a href="#pub-cure">CuRe</a> and <a href="#pub-eviscene">EviScene</a>.</span></li>
         <li><time datetime="2026-09">Sep 2026</time><span>Three papers accepted to <strong>NeurIPS 2026</strong>: <a href="#pub-readout">Rethinking the Readout</a>, <a href="#pub-mirror">MIRROR</a>, and <a href="#pub-mixforensics">MixForensics</a>.</span></li>
         <li><time datetime="2026-09">Sep 2026</time><span><a href="#pub-cure">CuRe</a>, on continuous supervision for AI-generated image detection, is out on arXiv.</span></li>
         <li><time datetime="2026-08">Aug 2026</time><span>Started robotics research at UC Berkeley.</span></li>
@@ -74,8 +75,24 @@
     </section>
 
     <section id="publications" aria-labelledby="h-pubs">
-      <h2 id="h-pubs">Selected Publications</h2>
+      <div class="pubhead">
+        <h2 id="h-pubs">Publications</h2>
+        <div class="pubtabs" role="tablist" aria-label="Choose a list" hidden>
+          <button type="button" role="tab" id="tab-selected" aria-controls="selected-publications" aria-selected="true">Selected <span class="n">(3)</span></button>
+          <button type="button" role="tab" id="tab-all" aria-controls="all-publications" aria-selected="false">All <span class="n">(7)</span></button>
+        </div>
+      </div>
+      <div id="selected-publications" role="tabpanel" aria-labelledby="tab-selected">
       <ul class="pubs">
+        <li class="pub" id="pub-cure">
+          <a class="thumb" href="projects/cure/index.html" tabindex="-1" aria-hidden="true"><img src="assets/img/pub/cure-teaser.jpg" alt="Teaser figure of CuRe: binary supervision versus continuous source change" width="1400" height="400"></a>
+          <div>
+            <h3 class="pub-title"><a href="projects/cure/index.html">Learning Continuous Source Responses for Generalizable AI-Generated Image Detection</a></h3>
+            <p class="authors"><span class="me">Manni Cui</span>, Ruiqi Liu, Zijian Yu, Hao Tan, Zibo Wei, Zian Wang, Ziheng Qin, Huijia Zhu, Weiqiang Wang, Jun Lan, Shu Wu</p>
+            <p class="venue"><em>ICLR 2027</em></p>
+            <p class="links"><a href="projects/cure/index.html">Project page</a><span class="sep">/</span><a href="https://arxiv.org/abs/2609.14316">arXiv</a><span class="sep">/</span><a href="https://github.com/manic-cui/CuRe">Code</a></p>
+          </div>
+        </li>
         <li class="pub" id="pub-readout">
           <a class="thumb" href="projects/rethinking-the-readout/index.html" tabindex="-1" aria-hidden="true"><img src="assets/img/pub/readout-teaser.jpg" alt="Teaser figure of Rethinking the Readout: the readout is the bottleneck for AI-generated video detection" width="1400" height="400"></a>
           <div>
@@ -94,21 +111,9 @@
             <p class="links"><a href="https://openreview.net/forum?id=rNJxI4kA0N">OpenReview</a><span class="sep">/</span><a href="https://arxiv.org/abs/2602.02222">arXiv</a></p>
           </div>
         </li>
-        <li class="pub" id="pub-cure">
-          <a class="thumb" href="projects/cure/index.html" tabindex="-1" aria-hidden="true"><img src="assets/img/pub/cure-teaser.jpg" alt="Teaser figure of CuRe: binary supervision versus continuous source change" width="1400" height="400"></a>
-          <div>
-            <h3 class="pub-title"><a href="projects/cure/index.html">Learning Continuous Source Responses for Generalizable AI-Generated Image Detection</a></h3>
-            <p class="authors"><span class="me">Manni Cui</span>, Ruiqi Liu, Zijian Yu, Hao Tan, Zibo Wei, Zian Wang, Ziheng Qin, Huijia Zhu, Weiqiang Wang, Jun Lan, Shu Wu</p>
-            <p class="venue"><em>ICLR 2027</em></p>
-            <p class="links"><a href="projects/cure/index.html">Project page</a><span class="sep">/</span><a href="https://arxiv.org/abs/2609.14316">arXiv</a><span class="sep">/</span><a href="https://github.com/manic-cui/CuRe">Code</a></p>
-          </div>
-        </li>
       </ul>
-      <p class="note">* Equal contribution</p>
-    </section>
-
-    <section id="all-publications" aria-labelledby="h-allpubs">
-      <h2 id="h-allpubs">All Publications</h2>
+      </div>
+      <div id="all-publications" role="tabpanel" aria-labelledby="tab-all">
       <ul class="publist">
         <li>
           <span class="tag" data-venue="iclr">ICLR 2027</span>
@@ -117,7 +122,7 @@
             <p class="authors"><span class="me">Manni Cui</span>, Ruiqi Liu, Zijian Yu, Hao Tan, Zibo Wei, Zian Wang, Ziheng Qin, Huijia Zhu, Weiqiang Wang, Jun Lan, Shu Wu</p>
           </div>
         </li>
-        <li>
+        <li id="pub-eviscene">
           <span class="tag" data-venue="iclr">ICLR 2027</span>
           <div>
             <p class="pl-title"><a href="https://arxiv.org/abs/2610.14609">EviScene: Beyond “Is It AI?” for Agentic Image Factuality Assessment</a></p>
@@ -160,6 +165,49 @@
           </div>
         </li>
       </ul>
+      </div>
+      <p class="note">* Equal contribution</p>
+      <script>
+      // Selected / All switch. Without JavaScript both lists are simply shown one after the other.
+      (function () {
+        var bar = document.querySelector(".pubtabs");
+        var tabs = [].slice.call(bar.querySelectorAll("[role=tab]"));
+        function panel(t) { return document.getElementById(t.getAttribute("aria-controls")); }
+        function show(tab) {
+          tabs.forEach(function (t) {
+            var on = t === tab;
+            t.setAttribute("aria-selected", on);
+            t.tabIndex = on ? 0 : -1;
+            panel(t).hidden = !on;
+          });
+        }
+        // open the list that holds the link target, e.g. #pub-cure from the news
+        function reveal(hash) {
+          var el = hash.length > 1 && document.getElementById(hash.slice(1));
+          var tab = el && tabs.filter(function (t) { return panel(t).contains(el); })[0];
+          if (tab) show(tab);
+          return tab ? el : null;
+        }
+        tabs.forEach(function (t, i) {
+          t.querySelector(".n").textContent = "(" + panel(t).querySelectorAll("li.pub, .publist > li").length + ")";
+          t.addEventListener("click", function () { show(t); });
+          t.addEventListener("keydown", function (e) {
+            if (e.key !== "ArrowLeft" && e.key !== "ArrowRight") return;
+            var next = tabs[(i + 1) % tabs.length];
+            show(next); next.focus(); e.preventDefault();
+          });
+        });
+        bar.hidden = false;
+        show(tabs[0]);
+        document.addEventListener("click", function (e) {
+          var a = e.target.closest && e.target.closest('a[href^="#"]');
+          if (a) reveal(a.getAttribute("href"));
+        });
+        function go() { var el = reveal(location.hash); if (el) el.scrollIntoView(); }
+        window.addEventListener("hashchange", go);
+        window.addEventListener("load", go);
+      })();
+      </script>
     </section>
 
     <section id="education" aria-labelledby="h-edu">
