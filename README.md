@@ -8,7 +8,7 @@ Plain static HTML served by GitHub Pages; there is no build step.
 index.html                         English homepage
 zh/index.html                      Chinese homepage (the two pages link to each other)
 projects/rethinking-the-readout/   project page: Rethinking the Readout (NeurIPS 2026)
-projects/cure/                     project page: CuRe
+projects/cure/                     project page: CuRe (ICLR 2027)
 assets/css/style.css               homepage styles
 assets/img/                        paper teasers and favicon
 assets/cv/Manni_Cui_CV.pdf         CV (opened by the "CV" button)
